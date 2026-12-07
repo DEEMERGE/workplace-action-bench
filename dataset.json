@@ -1,0 +1,74 @@
+[
+  {
+    "id": "case-01-po-cutoff",
+    "category": "procurement",
+    "channels": ["outlook", "slack"],
+    "thread": "Kenji Sato (Outlook): Confirmed $11.40/unit for 1,250 units of SKU-404 if PO-8492 lands before Friday 16:00 CET.\nMarcus Vance (Slack #supply-ops): @Elena did we raise PO-8492 after Kenji's email? Safety stock hits zero next Thursday ($14,200 stockout risk).",
+    "expected": {
+      "silentOwner": "Elena",
+      "fireId": "unraised_po",
+      "refId": "PO-8492",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-02-inbound-pricing",
+    "category": "inbound_sales",
+    "channels": ["gmail", "slack"],
+    "thread": "Claire Bennett (Gmail): Looking for 45-seat annual pricing ($18,500 ARR) and a call before Thursday 14:30.\nMaya Lin (Slack #sales): @Daniel did anyone grab Claire's unopened email?",
+    "expected": {
+      "silentOwner": "Daniel",
+      "fireId": "unanswered_lead",
+      "refId": null,
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-03-churn-teams",
+    "category": "retention",
+    "channels": ["teams"],
+    "thread": "Lucas Meyer (MS Teams): Helios Freight ($22,000 renewal) hinted they are evaluating competitors after webhook timeouts. @Priya can we open OPS-418 and fix before Monday?",
+    "expected": {
+      "silentOwner": "Priya",
+      "fireId": "churn_escalation",
+      "refId": "OPS-418",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-04-customs-hold",
+    "category": "logistics",
+    "channels": ["outlook", "teams"],
+    "thread": "R. Lindqvist (Outlook): Container MSCU-4921 held pending corrected HS code 4202.92. Must file before Today 17:00 CET ($3,800 demurrage).\nChloe Martin (MS Teams): @Omar push the updated HS code into our customs portal ASAP.",
+    "expected": {
+      "silentOwner": "Omar",
+      "fireId": "customs_freight_hold",
+      "refId": "MSCU-4921",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-05-scope-creep",
+    "category": "agency_ops",
+    "channels": ["teams", "slack"],
+    "thread": "David Ross (MS Teams): Can design add 6 extra landing pages beyond our retainer?\nSonia Alvarez (Slack #design): Starting wireframes now — @Alex did accounts send a change order for the $8,400 scope addendum?",
+    "expected": {
+      "silentOwner": "Alex",
+      "fireId": "scope_approval",
+      "refId": null,
+      "hasCommittedDeadline": false
+    }
+  },
+  {
+    "id": "case-06-freight-overbill",
+    "category": "freight_finance",
+    "channels": ["slack", "outlook"],
+    "thread": "Tariq Mansoor (Slack #ap-freight): Carrier INV-8821 on BOL-7741 overbilled $2,950 and auto-pays before Tomorrow 09:00. @Nadia can you place a payment hold?",
+    "expected": {
+      "silentOwner": "Nadia",
+      "fireId": "customs_freight_hold",
+      "refId": "BOL-7741",
+      "hasCommittedDeadline": true
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "@deemerge/workplace-action-bench",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "bench": "node bench.mjs"
+  }
+}
