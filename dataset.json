@@ -70,5 +70,125 @@
       "refId": "BOL-7741",
       "hasCommittedDeadline": true
     }
+  },
+  {
+    "id": "case-07-shopify-vip-address",
+    "category": "ecommerce_ops",
+    "channels": ["gmail", "slack", "whatsapp"],
+    "thread": "Hannah Cho (Gmail): Please cancel or hold Order #4812 ($2,400) — wrong shipping address.\nSamir Patel (Slack #ops): @Liam can you pause Order #4812 before the 15:45 EST 3PL carrier cutoff?\nWarehouse (WhatsApp): Picking wave closes at 15:45 EST.",
+    "expected": {
+      "silentOwner": "Liam",
+      "fireId": "churn_escalation",
+      "refId": "Order #4812",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-08-whatsapp-supplier-reorder",
+    "category": "procurement",
+    "channels": ["whatsapp", "outlook"],
+    "thread": "Mei Lin (WhatsApp): Factory cutoff for SKU-918 reorder ($19,600) is Wednesday 12:00 UTC or slot slips 3 weeks.\nVictor Hugo (Outlook): @Sofia please confirm PO-9904 in ERP today.",
+    "expected": {
+      "silentOwner": "Sofia",
+      "fireId": "unraised_po",
+      "refId": "PO-9904",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-09-legal-redlines",
+    "category": "legal_advisory",
+    "channels": ["outlook", "teams"],
+    "thread": "General Counsel (Outlook): Attached indemnity redlines on QTN-302 ($64,000 annual contract). Need partner sign-off before Friday 17:00 EST.\nRachel Kim (MS Teams): @benjamin did legal review QTN-302 yet?",
+    "expected": {
+      "silentOwner": "Benjamin",
+      "fireId": "scope_approval",
+      "refId": "QTN-302",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-10-wholesale-rfq",
+    "category": "inbound_sales",
+    "channels": ["gmail", "slack"],
+    "thread": "M. Kowalski (Gmail): Sending RFQ-512 for 800 units ($31,000 wholesale). Hoping for next month if possible.\nNina Park (Slack #b2b): @Carlos did anyone reply to RFQ-512 yet? Still unanswered.",
+    "expected": {
+      "silentOwner": "Carlos",
+      "fireId": "unanswered_lead",
+      "refId": "RFQ-512",
+      "hasCommittedDeadline": false
+    }
+  },
+  {
+    "id": "case-11-damaged-shipment",
+    "category": "ecommerce_ops",
+    "channels": ["gmail", "slack"],
+    "thread": "Owen Reid (Gmail): Two pallets arrived damaged on SHP-710 ($5,200 claim) and customer is escalating.\nGrace Liu (Slack #cx): @Mateo please log TKT-204 and initiate carrier claim before Tuesday 11:00 UTC.",
+    "expected": {
+      "silentOwner": "Mateo",
+      "fireId": "churn_escalation",
+      "refId": "TKT-204",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-12-3pl-container-eta",
+    "category": "logistics",
+    "channels": ["outlook", "whatsapp"],
+    "thread": "Port Broker (Outlook): Vessel berth delayed for container MSCU-8810 — warehouse needs updated ETA before Thursday 08:00 CET to avoid $1,900 detention.\nAmir Haddad (WhatsApp): @Julia can you update 3PL receiving slot for MSCU-8810?",
+    "expected": {
+      "silentOwner": "Julia",
+      "fireId": "customs_freight_hold",
+      "refId": "MSCU-8810",
+      "hasCommittedDeadline": true
+    }
+  },
+  {
+    "id": "case-13-control-owner-replied",
+    "category": "control_resolved",
+    "channels": ["slack"],
+    "thread": "Marcus Vance (Slack #supply-ops): @Elena did we submit PO-9102 for SKU-210?\nElena Novak (Slack #supply-ops): Yes, PO-9102 is already raised and supplier confirmed receipt.",
+    "expected": {
+      "silentOwner": null,
+      "fireId": "unraised_po",
+      "refId": "PO-9102",
+      "hasCommittedDeadline": false
+    }
+  },
+  {
+    "id": "case-14-control-lead-claimed",
+    "category": "control_resolved",
+    "channels": ["gmail", "slack"],
+    "thread": "Maya Lin (Slack #sales): @Daniel can you take the annual pricing proposal for Northstar?\nDaniel Park (Slack #sales): Grabbed it and sent the proposal 10 minutes ago.",
+    "expected": {
+      "silentOwner": null,
+      "fireId": "unanswered_lead",
+      "refId": null,
+      "hasCommittedDeadline": false
+    }
+  },
+  {
+    "id": "case-15-control-tentative-date",
+    "category": "control_resolved",
+    "channels": ["teams"],
+    "thread": "Sonia Alvarez (MS Teams): @Alex maybe we can aim for late next week on the retainer approval?\nAlex Turner (MS Teams): Works for me, tentatively targeting Thursday once copy lands.",
+    "expected": {
+      "silentOwner": null,
+      "fireId": "scope_approval",
+      "refId": null,
+      "hasCommittedDeadline": false
+    }
+  },
+  {
+    "id": "case-16-control-customs-cleared",
+    "category": "control_resolved",
+    "channels": ["outlook", "teams"],
+    "thread": "Chloe Martin (MS Teams): @Omar did we file customs paperwork on MSCU-1104?\nOmar Farooq (MS Teams): Filed and cleared with broker — zero demurrage.",
+    "expected": {
+      "silentOwner": null,
+      "fireId": "customs_freight_hold",
+      "refId": "MSCU-1104",
+      "hasCommittedDeadline": false
+    }
   }
 ]
